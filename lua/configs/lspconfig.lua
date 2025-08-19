@@ -1,6 +1,6 @@
 require("nvchad.configs.lspconfig").defaults()
 
-local servers = { "html", "cssls" }
+local servers = { "html" }
 vim.lsp.enable(servers)
 
 local mason_lspconfig = require("mason-lspconfig")
