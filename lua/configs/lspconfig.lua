@@ -12,6 +12,7 @@ mason_lspconfig.setup {
     "pyright",
     "kotlin_language_server",
     "omnisharp",
+    "html",
   },
 }
 
