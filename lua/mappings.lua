@@ -41,9 +41,13 @@ map("n", "<leader>lg", function()
   end
 end, { desc = "Toggle floating lazygit" })
 
-map("n", "<leader>cc", "<cmd>CopilotChatToggle<CR>", { desc = "Copilot toggle" })
+-- map("n", "<leader>cc", "<cmd>CopilotChatToggle<CR>", { desc = "Copilot toggle" })
 map("n", "<leader>nh", ":Gitsigns next_hunk<CR>", { desc = "Git: next hunk" })
 map("n", "<leader>rh", ":Gitsigns reset_hunk<CR>", { desc = "Git: reset hunk" })
 map("n", "<leader>ph", ":Gitsigns preview_hunk<CR>", { desc = "Git: preview hunk" })
 map("n", "<leader>gb", ":Gitsigns blame_line<CR>", { desc = "Git: blame line" })
+
+map({ "n", "x" }, "<leader>oa", function() require("opencode").ask("@this: ", { submit = true }) end, { desc = "Ask opencode…" })
+map({ "n", "x" }, "<leader>oe", function() require("opencode").select() end, { desc = "Execute opencode action…" })
+map({ "n", "t" }, "<leader>oo", function() require("opencode").toggle() end, { desc = "Toggle opencode" })
 
