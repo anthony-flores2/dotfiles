@@ -41,7 +41,6 @@ map("n", "<leader>lg", function()
   end
 end, { desc = "Toggle floating lazygit" })
 
--- map("n", "<leader>cc", "<cmd>CopilotChatToggle<CR>", { desc = "Copilot toggle" })
 map("n", "<leader>nh", ":Gitsigns next_hunk<CR>", { desc = "Git: next hunk" })
 map("n", "<leader>rh", ":Gitsigns reset_hunk<CR>", { desc = "Git: reset hunk" })
 map("n", "<leader>ph", ":Gitsigns preview_hunk<CR>", { desc = "Git: preview hunk" })
