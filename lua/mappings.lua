@@ -48,5 +48,12 @@ map("n", "<leader>gb", ":Gitsigns blame_line<CR>", { desc = "Git: blame line" })
 
 map({ "n", "x" }, "<leader>oa", function() require("opencode").ask("@this: ", { submit = true }) end, { desc = "Ask opencode…" })
 map({ "n", "x" }, "<leader>oe", function() require("opencode").select() end, { desc = "Execute opencode action…" })
-map({ "n", "t" }, "<leader>oo", function() require("opencode").toggle() end, { desc = "Toggle opencode" })
-
+map({ "n", "t" }, "<leader>oo", function()
+  require("snacks.terminal").toggle("opencode --port", {
+    win = {
+      position = "right",
+      width = 0.35,
+      enter = false,
+    },
+  })
+end, { desc = "Toggle opencode" })
