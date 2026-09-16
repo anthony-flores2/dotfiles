@@ -38,18 +38,6 @@ vim.schedule(function()
   require "mappings"
 end)
 
--- obsidian
-require("obsidian").setup(
-	{
-    workspaces = {
-      {
-        name = "obsidian",
-        path = "/mnt/c/Users/florea79/obsidian",
-      },
-    },
-	}
-)
-
 -- wsl stuff
 vim.g.clipboard = {
   name = 'WslClipboard',
@@ -68,4 +56,3 @@ vim.g.clipboard = {
 vim.o.cursorlineopt = "both"
 vim.opt.wrap = false
 vim.wo.relativenumber = true
-
