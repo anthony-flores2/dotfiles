@@ -69,9 +69,12 @@ return {
       vim.g.opencode_opts = {
         -- Your configuration, if any — see `lua/opencode/config.lua`, or "goto definition" on the type or field.
         provider = {
-          enabled = "tmux",
-          tmux = {
-            options = "-h -p 35", -- Horizontal split, 35% width
+          enabled = "snacks",
+          snacks = {
+            win = {
+              position = "right",
+              width = 0.35, -- 35% width
+            }
           }
         }
       }
